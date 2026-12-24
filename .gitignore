@@ -1,0 +1,9 @@
+data/*.csv
+data/*.zip
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+outputs/submission_reproduced.csv
+outputs_optional/
+outputs/*_predictions.csv
