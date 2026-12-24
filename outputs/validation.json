@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "submission_rows": 299844,
+  "headers": [
+    "id",
+    "satisfaction"
+  ],
+  "sample_id_order_matches": true,
+  "unique_ids": true,
+  "no_missing_probabilities": true,
+  "all_probabilities_between_0_and_1": true,
+  "saved_model_reproduction_byte_identical": true,
+  "independent_rank_roc_auc": 0.9560825820221533,
+  "unit_tests_passed": 5,
+  "submission_sha256": "0da7f84303ed71cf396f7b88a4e0bf7a78f70b43f1f6081033fa21d70b308a22"
+}

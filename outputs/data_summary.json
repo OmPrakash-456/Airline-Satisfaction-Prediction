@@ -1,0 +1,18 @@
+{
+  "train_rows": 699635,
+  "test_rows": 299844,
+  "raw_features": 21,
+  "engineered_columns": 33,
+  "target_counts": {
+    "0": 389296,
+    "1": 310339
+  },
+  "train_missing": {
+    "Arrival Delay in Minutes": 292
+  },
+  "test_missing": {
+    "Arrival Delay in Minutes": 130
+  },
+  "duplicate_feature_rows_train": 0,
+  "duplicate_feature_rows_test": 0
+}

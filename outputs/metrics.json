@@ -1,0 +1,114 @@
+{
+  "train_rows": 699635,
+  "test_rows": 299844,
+  "raw_features": 21,
+  "engineered_columns": 33,
+  "target_counts": {
+    "0": 389296,
+    "1": 310339
+  },
+  "train_missing": {
+    "Arrival Delay in Minutes": 292
+  },
+  "test_missing": {
+    "Arrival Delay in Minutes": 130
+  },
+  "duplicate_feature_rows_train": 0,
+  "duplicate_feature_rows_test": 0,
+  "encoded_features": 38,
+  "seed": 42,
+  "folds": 3,
+  "quick": false,
+  "model_configurations": {
+    "linear_logistic": {
+      "kind": "logistic",
+      "steps": 320
+    },
+    "hist_boost_depth4": {
+      "kind": "boost",
+      "rounds": 95,
+      "depth": 4,
+      "lr": 0.12,
+      "sample_rows": 55000
+    },
+    "hist_boost_depth6": {
+      "kind": "boost",
+      "rounds": 135,
+      "depth": 6,
+      "lr": 0.1,
+      "sample_rows": 55000
+    }
+  },
+  "development_rows": 594690,
+  "holdout_rows": 104945,
+  "model_comparison": [
+    {
+      "model": "hist_boost_depth6",
+      "oof_auc": 0.9565058173218667,
+      "mean_fold_auc": 0.9565162702255413,
+      "std_fold_auc": 0.0002348177807263467,
+      "fold_1_auc": 0.9566388614619488,
+      "fold_2_auc": 0.9561876964249416,
+      "fold_3_auc": 0.9567222527897338
+    },
+    {
+      "model": "hist_boost_depth4",
+      "oof_auc": 0.9550732876010681,
+      "mean_fold_auc": 0.9550826117986468,
+      "std_fold_auc": 0.0001788859356031048,
+      "fold_1_auc": 0.9552718219098394,
+      "fold_2_auc": 0.9548425766316507,
+      "fold_3_auc": 0.9551334368544505
+    },
+    {
+      "model": "linear_logistic",
+      "oof_auc": 0.9296550219653129,
+      "mean_fold_auc": 0.9296893069084312,
+      "std_fold_auc": 0.0005544901625211898,
+      "fold_1_auc": 0.9290873869880695,
+      "fold_2_auc": 0.9304255349671479,
+      "fold_3_auc": 0.9295549987700763
+    }
+  ],
+  "ensemble_trials": [
+    {
+      "members": [
+        "hist_boost_depth6",
+        "hist_boost_depth4"
+      ],
+      "oof_auc": 0.9561664979895375
+    },
+    {
+      "members": [
+        "hist_boost_depth6",
+        "hist_boost_depth4",
+        "linear_logistic"
+      ],
+      "oof_auc": 0.9534964314854404
+    }
+  ],
+  "selected_models": [
+    "hist_boost_depth6"
+  ],
+  "selected_development_oof_auc": 0.9565058173218667,
+  "holdout_metrics": {
+    "roc_auc": 0.9560825820221533,
+    "log_loss": 0.23557174994748653,
+    "accuracy_at_0_5": 0.9230930487398161,
+    "balanced_accuracy_at_0_5": 0.9209018021693827,
+    "confusion_matrix_at_0_5": [
+      [
+        54909,
+        3485
+      ],
+      [
+        4586,
+        41965
+      ]
+    ]
+  },
+  "submission_rows": 299844,
+  "submission_probability_min": 0.005499738734215498,
+  "submission_probability_max": 0.9927170276641846,
+  "elapsed_seconds": 133.59
+}
